@@ -1,16 +1,18 @@
-## Hi there 👋
+## 🐣 About Me:
 
-<!--
-**Sahil7475/Sahil7475** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi there 👋
 
-Here are some ideas to get you started:
+Nice meeting you, I'm **Sahil**!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧑‍💻 I'm currently working as a **Software Developer** in **HealthTech**
+- 💬 Ask me about **Web development related stuff**
+- 📫 How to reach me: **LinkedIn – @sahil7475**
+- 😄 Pronouns: **He/His**
+- ⚡ Fun fact: If I am not coding then I am probably chilling with my friends or going on adventures with them
+
+---
+
+## 🌐 Socials:
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
